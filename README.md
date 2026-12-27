@@ -9,7 +9,7 @@ I built it as the final project of my machine learning internship at **Devsinc**
 ## How it works
 
 ```mermaid
-flowchart LR
+flowchart TD
     Q[Question] --> E[Embed<br>all-MiniLM-L6-v2]
     E --> F[Find the 3 closest<br>questions with FAISS]
     F --> P[Prompt = their answers<br>+ the question]
