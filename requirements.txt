@@ -1,0 +1,13 @@
+pandas<3
+datasets
+torch
+transformers>=4.46,<5
+sentence-transformers>=3.3,<5
+faiss-cpu
+sentencepiece
+peft
+bitsandbytes
+accelerate
+groq
+tqdm
+jupyter
